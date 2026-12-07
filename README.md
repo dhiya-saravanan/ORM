@@ -31,7 +31,9 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
-'python
+```python
+from http.server import HTTPServer
+BaseHTTPRequestHandler
 admin.py
 
 from django.contrib import admin
@@ -51,7 +53,8 @@ from django.db import models
 
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
-'
+'''
+
 ## OUTPUT
 <img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/36b18c35-7105-41ba-9b8c-6aba3c8061e6" />
 
