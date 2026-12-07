@@ -31,6 +31,7 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
+<<<<<<< HEAD
 '''
 admin.py
 
@@ -52,11 +53,18 @@ from django.db import models
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
 '''
+=======
+
+
+>>>>>>> 2c5caf6d92163cd1cecce9e8e199e8c8b5467e0f
 
 
 
 ## OUTPUT
+<<<<<<< HEAD
 ![alt text](<Screenshot 2026-12-01 222853.png>)
+=======
+>>>>>>> 2c5caf6d92163cd1cecce9e8e199e8c8b5467e0f
 
 
 ## RESULT
