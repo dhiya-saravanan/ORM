@@ -38,7 +38,7 @@ from django.contrib import admin
 from .models import Employee, EmployeeAdmin
 
 admin.site.register(Employee, EmployeeAdmin)
-
+'python
 
 models.py
 from django.db import models
@@ -51,11 +51,7 @@ from django.db import models
 
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
-
-
-
-
-
+'
 ## OUTPUT
 <img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/36b18c35-7105-41ba-9b8c-6aba3c8061e6" />
 
