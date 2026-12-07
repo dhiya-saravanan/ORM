@@ -55,8 +55,3 @@ class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
 '''
 
-## OUTPUT
-<img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/36b18c35-7105-41ba-9b8c-6aba3c8061e6" />
-
-## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
