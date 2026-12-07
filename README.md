@@ -1,32 +1,63 @@
-# Django ORM Practical Exercise
+# Ex02 Django ORM Web Application
+## Date: 7/12/2026
 
-## College Canteen – Food Order Tracker
+## AIM
+To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
 
-### Problem Statement
+## DESIGN STEPS
 
-Your college canteen wants to develop a Django application to manage food orders. Create a Django model to store order details and use Django ORM to perform database operations.
+### STEP 1:
+Clone the problem from GitHub
 
-### Task 1: Create the Model
+### STEP 2:
+Create a new app in Django project
 
-Create a Django model named `FoodOrder` with the following fields:
+### STEP 3:
+Enter the code for admin.py and models.py
 
-| S. No. | Field Name    | Data Type    |
-| -----: | ------------- | ------------ |
-|      1 | customer_name | CharField    |
-|      2 | food_item     | CharField    |
-|      3 | quantity      | IntegerField |
-|      4 | price         | IntegerField |
-|      5 | is_delivered  | BooleanField |
+### STEP 4:
+Detect changes and create migration files that describe how to modify the database schema
 
-### Task 2: Insert the Following Data
+### STEP 5:
+Execute the migration files and update the database schema to match your Django models
 
-Insert the following five food orders into the database.
+### STEP 6:
+Create a superuser with full access rights to all models and data through the admin interface.
 
-| S. No. | Customer Name | Food Item    | Quantity | Price (₹) | Is Delivered |
-| -----: | ------------- | ------------ | -------: | --------: | ------------ |
-|      1 | Arun          | Pizza        |        2 |       250 | Yes          |
-|      2 | Priya         | Burger       |        1 |       120 | No           |
-|      3 | Karthik       | Sandwich     |        3 |       180 | Yes          |
-|      4 | Divya         | Pizza        |        1 |       125 | No           |
-|      5 | Sanjay        | French Fries |        2 |       160 | No           |
+### STEP 7:
+Apply the migration files of the created app to the database
 
+### STEP 8:
+Execute Django admin using localhost and create details for 10 entries
+
+## PROGRAM
+'''
+admin.py
+
+from django.contrib import admin
+from .models import Employee, EmployeeAdmin
+
+admin.site.register(Employee, EmployeeAdmin)
+
+
+models.py
+from django.db import models
+from django.db import models
+    eid = models.CharField(max_length=20, help_text="Employee ID")
+    name = models.CharField(max_length=100)
+    salary = models.IntegerField()
+    age = models.IntegerField()
+    email = models.EmailField()
+
+class EmployeeAdmin(admin.ModelAdmin):
+    list_display = ('eid', 'name', 'salary', 'age', 'email')
+'''
+
+
+
+## OUTPUT
+![alt text](<Screenshot 2026-12-01 222853.png>)
+
+
+## RESULT
+Thus the program for creating vehicle service Database using ORM hss been executed successfully.
