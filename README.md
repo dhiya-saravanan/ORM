@@ -31,8 +31,7 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
-<<<<<<< HEAD
-'''
+
 admin.py
 
 from django.contrib import admin
@@ -52,20 +51,13 @@ from django.db import models
 
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
-'''
-=======
 
 
->>>>>>> 2c5caf6d92163cd1cecce9e8e199e8c8b5467e0f
 
 
 
 ## OUTPUT
-<<<<<<< HEAD
-![alt text](<Screenshot 2026-12-01 222853.png>)
-=======
->>>>>>> 2c5caf6d92163cd1cecce9e8e199e8c8b5467e0f
-
+<img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/36b18c35-7105-41ba-9b8c-6aba3c8061e6" />
 
 ## RESULT
 Thus the program for creating vehicle service Database using ORM hss been executed successfully.
