@@ -52,9 +52,9 @@ from django.db import models
 
 class EmployeeAdmin(admin.ModelAdmin):
     list_display = ('eid', 'name', 'salary', 'age', 'email')
-'''
+```
 ## OUTPUT
-<img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/36b18c35-7105-41ba-9b8c-6aba3c8061e6" />
+<img width="1076" height="787" alt="Screenshot 2026-12-01 222853" src="https://github.com/user-attachments/assets/48738b7c-af94-4615-87f0-8d442c40d5fc" />
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+developed a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
